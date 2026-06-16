@@ -1,0 +1,26 @@
+{
+  "name": "cytro-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp de NTEK para cotizaciones y captura de leads.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "meta",
+    "express",
+    "supabase",
+    "ntek",
+    "cytro"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
